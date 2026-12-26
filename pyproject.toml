@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vjepa21-dense-robotics"
+version = "0.1.0"
+description = "V-JEPA 2.1: Dense Predictive Loss, Deep Self-Supervision, and Action-Conditioned Robotic Manipulation (arXiv:2603.14482)."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+  { name = "drmysore", email = "drmysore@users.noreply.github.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.1",
+  "numpy>=1.24",
+  "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+]
+
+[project.urls]
+Homepage = "https://github.com/drmysore/vjepa21-dense-robotics"
+Repository = "https://github.com/drmysore/vjepa21-dense-robotics"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
